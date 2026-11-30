@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.1.25](https://github.com/laurigates/comfyui-sampler-info/compare/comfyui-sampler-info-v0.1.24...comfyui-sampler-info-v0.1.25) (2026-11-30)
+
+
+### Bug Fixes
+
+* **deps:** update dependency playwright to v1.65.1 ([#121](https://github.com/laurigates/comfyui-sampler-info/issues/121)) ([f91b93a](https://github.com/laurigates/comfyui-sampler-info/commit/f91b93a0e40b2b7c934985c5314fd677ce5600f5))
+
+
+### Miscellaneous
+
+* **deps:** update dependency virtualenv to v21.14.13 [security] ([#120](https://github.com/laurigates/comfyui-sampler-info/issues/120)) ([75053ad](https://github.com/laurigates/comfyui-sampler-info/commit/75053adb5242cfc3e2b18780599c81dbbc818045))
+
 ## [0.1.24](https://github.com/laurigates/comfyui-sampler-info/compare/comfyui-sampler-info-v0.1.23...comfyui-sampler-info-v0.1.24) (2026-11-26)
 
 
