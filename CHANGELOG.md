@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.26](https://github.com/laurigates/comfyui-sampler-info/compare/comfyui-sampler-info-v0.1.25...comfyui-sampler-info-v0.1.26) (2026-12-05)
+
+
+### Miscellaneous
+
+* **deps:** lock file maintenance ([#123](https://github.com/laurigates/comfyui-sampler-info/issues/123)) ([d59d162](https://github.com/laurigates/comfyui-sampler-info/commit/d59d162d772983ff57424f38322c608105349363))
+
 ## [0.1.25](https://github.com/laurigates/comfyui-sampler-info/compare/comfyui-sampler-info-v0.1.24...comfyui-sampler-info-v0.1.25) (2026-11-30)
 
 
