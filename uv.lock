@@ -35,7 +35,7 @@ wheels = [
 
 [[package]]
 name = "comfyui-sampler-info"
-version = "0.1.25"
+version = "0.1.26"
 source = { virtual = "." }
 dependencies = [
     { name = "comfyui-frontend-package" },
