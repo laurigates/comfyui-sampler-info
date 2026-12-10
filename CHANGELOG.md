@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.27](https://github.com/laurigates/comfyui-sampler-info/compare/comfyui-sampler-info-v0.1.26...comfyui-sampler-info-v0.1.27) (2026-12-09)
+
+
+### Miscellaneous
+
+* **claude:** reconcile Claude Code config with the repo baseline ([#127](https://github.com/laurigates/comfyui-sampler-info/issues/127)) ([098e04f](https://github.com/laurigates/comfyui-sampler-info/commit/098e04f0b1e5c811f234eb338c5843239878aa1c))
+
 ## [0.1.26](https://github.com/laurigates/comfyui-sampler-info/compare/comfyui-sampler-info-v0.1.25...comfyui-sampler-info-v0.1.26) (2026-12-05)
 
 
