@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.1.29](https://github.com/laurigates/comfyui-sampler-info/compare/comfyui-sampler-info-v0.1.28...comfyui-sampler-info-v0.1.29) (2026-12-18)
+
+
+### Bug Fixes
+
+* **deps:** update dependency playwright to v1.65.2 ([#126](https://github.com/laurigates/comfyui-sampler-info/issues/126)) ([a928015](https://github.com/laurigates/comfyui-sampler-info/commit/a928015f0d9c5843c3153ef92da2a2b19292a904))
+
+
+### Miscellaneous
+
+* **claude:** reconcile Claude Code config with the repo baseline ([#131](https://github.com/laurigates/comfyui-sampler-info/issues/131)) ([b4c9648](https://github.com/laurigates/comfyui-sampler-info/commit/b4c96482d67c35e815437a842909ca3dc3d95c37))
+* **deps:** update dependency filelock to v4.3.0 [security] ([#125](https://github.com/laurigates/comfyui-sampler-info/issues/125)) ([98bc301](https://github.com/laurigates/comfyui-sampler-info/commit/98bc30118b2e0393b2836b8e06a53ec0badc5940))
+
 ## [0.1.28](https://github.com/laurigates/comfyui-sampler-info/compare/comfyui-sampler-info-v0.1.27...comfyui-sampler-info-v0.1.28) (2026-12-16)
 
 
