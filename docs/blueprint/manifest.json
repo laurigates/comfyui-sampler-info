@@ -1,9 +1,9 @@
 {
-  "format_version": "3.3.0",
+  "format_version": "3.5.0",
   "created_at": "2026-05-21T00:00:00.000Z",
-  "updated_at": "2026-05-22T00:00:00Z",
+  "updated_at": "2026-12-14T05:55:48Z",
   "created_by": {
-    "blueprint_plugin": "3.3.0"
+    "blueprint_plugin": "3.52.7"
   },
   "project": {
     "name": "comfyui-sampler-info",
@@ -17,7 +17,6 @@
     "has_adrs": true,
     "has_prps": true,
     "has_work_orders": true,
-    "has_ai_docs": false,
     "has_modular_rules": true,
     "has_feature_tracker": true,
     "has_document_detection": true,
@@ -328,9 +327,7 @@
           "PRD-001",
           "ADR-0007"
         ],
-        "github_issues": [
-          15
-        ]
+        "github_issues": []
       },
       "ADR-0011": {
         "path": "docs/blueprint/adrs/0011-adopt-comfy-modal-kit-field-provider.md",
@@ -350,17 +347,36 @@
       }
     },
     "github_issues": {
-      "6": "PRD-001",
-      "7": "ADR-0001",
-      "8": "ADR-0002",
-      "9": "ADR-0003",
-      "10": "ADR-0004",
-      "11": "ADR-0005",
-      "12": "ADR-0006",
-      "13": "ADR-0007",
-      "14": "ADR-0008",
-      "15": "TRP-001",
-      "63": "ADR-0011"
+      "6": [
+        "PRD-001"
+      ],
+      "7": [
+        "ADR-0001"
+      ],
+      "8": [
+        "ADR-0002"
+      ],
+      "9": [
+        "ADR-0003"
+      ],
+      "10": [
+        "ADR-0004"
+      ],
+      "11": [
+        "ADR-0005"
+      ],
+      "12": [
+        "ADR-0006"
+      ],
+      "13": [
+        "ADR-0007"
+      ],
+      "14": [
+        "ADR-0008"
+      ],
+      "63": [
+        "ADR-0011"
+      ]
     },
     "last_trp": 1
   },
@@ -460,6 +476,33 @@
       "status": "Accepted",
       "domain": "api-design",
       "created": "2026-07-02"
+    }
+  ],
+  "automation": {
+    "autonomy_level": 0,
+    "interaction_mode": "normal",
+    "work_orders": {
+      "auto_draft": false,
+      "auto_execute": false
+    }
+  },
+  "upgrade_history": [
+    {
+      "from": "3.3.0",
+      "to": "3.4.0",
+      "date": "2026-12-14T05:55:48Z",
+      "changes": [
+        "Added automation block (autonomy_level, interaction_mode, work_orders)",
+        "task_registry auto_run/schedule contract now executed by blueprint-autorun"
+      ]
+    },
+    {
+      "from": "3.4.0",
+      "to": "3.5.0",
+      "date": "2026-12-14T05:55:48Z",
+      "changes": [
+        "id_registry maintained by one engine (blueprint-autorun.sh --registry-reconcile)"
+      ]
     }
   ]
 }
