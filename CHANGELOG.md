@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.28](https://github.com/laurigates/comfyui-sampler-info/compare/comfyui-sampler-info-v0.1.27...comfyui-sampler-info-v0.1.28) (2026-12-16)
+
+
+### Miscellaneous
+
+* **blueprint:** upgrade manifest to format_version 3.5.0 ([#130](https://github.com/laurigates/comfyui-sampler-info/issues/130)) ([fd1112b](https://github.com/laurigates/comfyui-sampler-info/commit/fd1112bed6bef3809b2ff4f8d6e01f591e27dffa))
+
 ## [0.1.27](https://github.com/laurigates/comfyui-sampler-info/compare/comfyui-sampler-info-v0.1.26...comfyui-sampler-info-v0.1.27) (2026-12-09)
 
 
