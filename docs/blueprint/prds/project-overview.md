@@ -1,8 +1,8 @@
 ---
 id: PRD-001
 created: 2026-05-21
-modified: 2026-05-21
-status: Draft
+modified: 2026-12-22
+status: Accepted
 version: "1.0"
 relates-to: []
 github-issues: []
@@ -122,7 +122,7 @@ overwritten.
 | FR-011 | Arrow-button cycling preserved | Native `<` / `>` buttons on the combo widget retain their original increment/decrement behavior; only the center-click is intercepted. | P1 |
 | FR-012 | Long-press mobile tooltip | When `comfyui-touch-tooltips` companion pack is installed, the same tooltip text surfaces on long-press for mobile users. | P1 |
 | FR-013 | Graceful picker fallback | If `widget.onPointerDown` hook is no longer called by the frontend, picker silently stops opening and falls back to native dropdown. Tooltip enrichment (FR-001) continues to work. | P1 |
-| FR-014 | Static asset serving | Pack served as a ComfyUI frontend extension via `WEB_DIRECTORY = "./web"`. No Python nodes. JSON data files fetched at runtime via `/extensions/comfyui-sampler-info/data/`. | P0 |
+| FR-014 | Static asset serving | Pack served as a ComfyUI frontend extension via `WEB_DIRECTORY = "./web/dist"`. No Python nodes. JSON data files fetched at runtime via `/extensions/comfyui-sampler-info/data/`. | P0 |
 
 ### User Stories
 

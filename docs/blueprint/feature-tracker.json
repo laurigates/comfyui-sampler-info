@@ -3,7 +3,7 @@
   "project": "comfyui-sampler-info",
   "description": "Frontend-only ComfyUI plugin for sampler/scheduler enrichment and discovery",
   "created_at": "2026-05-21",
-  "last_updated": "2026-05-22",
+  "last_updated": "2026-12-22",
   "current_phase": "v0.1.x-corpus-patches",
   "prd_status": "Active",
   "statistics": {
@@ -66,9 +66,7 @@
       "status": "in_progress",
       "priority": "P2",
       "target_date": null,
-      "features": [
-        "FR-015"
-      ]
+      "features": ["FR-015"]
     },
     {
       "id": "v1.0.0-schema-stability",
@@ -97,7 +95,7 @@
         "Compatible with comfyui-touch-tooltips on mobile"
       ],
       "implementation": {
-        "files": ["web/js/sampler-info.js"],
+        "files": ["src/index.ts"],
         "tests": [],
         "commits": ["60a3d1c"]
       },
@@ -120,7 +118,7 @@
         "Modal properly closed"
       ],
       "implementation": {
-        "files": ["web/js/sampler-info.js"],
+        "files": ["src/index.ts"],
         "tests": [],
         "commits": ["60a3d1c"]
       },
@@ -142,7 +140,7 @@
         "Matched characters highlighted in results"
       ],
       "implementation": {
-        "files": ["web/js/sampler-info.js"],
+        "files": ["src/index.ts"],
         "tests": [],
         "commits": ["60a3d1c"]
       },
@@ -165,7 +163,7 @@
         "Type-to-search works from anywhere in modal"
       ],
       "implementation": {
-        "files": ["web/js/sampler-info.js"],
+        "files": ["src/index.ts"],
         "tests": [],
         "commits": ["60a3d1c"]
       },
@@ -230,7 +228,7 @@
         "No tooltip overwrites with null/empty values"
       ],
       "implementation": {
-        "files": ["web/js/sampler-info.js"],
+        "files": ["src/index.ts"],
         "tests": [],
         "commits": ["60a3d1c"]
       },
@@ -252,7 +250,7 @@
         "Automatic coverage of all compatible nodes"
       ],
       "implementation": {
-        "files": ["web/js/sampler-info.js"],
+        "files": ["src/index.ts"],
         "tests": [],
         "commits": ["60a3d1c"]
       },
@@ -275,7 +273,7 @@
         "Works on zoomed/panned canvas"
       ],
       "implementation": {
-        "files": ["web/js/sampler-info.js"],
+        "files": ["src/index.ts"],
         "tests": [],
         "commits": ["60a3d1c"]
       },
@@ -297,7 +295,7 @@
         "Covers ~110 token variants at family level"
       ],
       "implementation": {
-        "files": ["web/data/samplers.json", "web/js/sampler-info.js"],
+        "files": ["web/data/samplers.json", "src/index.ts"],
         "tests": ["tests/test_corpus.py"],
         "commits": ["60a3d1c"]
       },
@@ -319,7 +317,7 @@
         "Only center click intercepted for picker"
       ],
       "implementation": {
-        "files": ["web/js/sampler-info.js"],
+        "files": ["src/index.ts"],
         "tests": [],
         "commits": ["60a3d1c"]
       },
@@ -341,7 +339,7 @@
         "Mobile-friendly timing and UX"
       ],
       "implementation": {
-        "files": ["web/js/sampler-info.js"],
+        "files": ["src/index.ts"],
         "tests": [],
         "commits": ["60a3d1c"]
       },
@@ -363,7 +361,7 @@
         "Native dropdown reverts silently"
       ],
       "implementation": {
-        "files": ["web/js/sampler-info.js"],
+        "files": ["src/index.ts"],
         "tests": [],
         "commits": ["60a3d1c"]
       },
@@ -372,7 +370,7 @@
     {
       "id": "FR-014",
       "title": "Static asset serving",
-      "description": "Pack served as a ComfyUI frontend extension via `WEB_DIRECTORY = \"./web\"`. No Python nodes. JSON data files fetched at runtime via `/extensions/comfyui-sampler-info/data/`.",
+      "description": "Pack served as a ComfyUI frontend extension via `WEB_DIRECTORY = \"./web/dist\"`. No Python nodes. JSON data files fetched at runtime via `/extensions/comfyui-sampler-info/data/`.",
       "priority": "P0",
       "status": "complete",
       "source": "PRD-001",
@@ -385,7 +383,12 @@
         "No Python nodes included"
       ],
       "implementation": {
-        "files": ["__init__.py", "web/js/sampler-info.js", "web/data/samplers.json", "web/data/schedulers.json"],
+        "files": [
+          "__init__.py",
+          "src/index.ts",
+          "web/data/samplers.json",
+          "web/data/schedulers.json"
+        ],
         "tests": ["tests/test_init.py"],
         "commits": ["60a3d1c"]
       },
