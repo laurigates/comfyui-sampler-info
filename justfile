@@ -48,6 +48,44 @@ typecheck:
     bun run typecheck
 
 ##########
+# Quality
+##########
+
+# Lint Python + TS/JSON (no changes).
+[group: "quality"]
+lint:
+    uv run ruff check .
+    uv run ruff format --check .
+    bun run lint
+
+# Auto-format Python + TS/JSON.
+[group: "quality"]
+format:
+    uv run ruff format .
+    uv run ruff check --fix .
+    bunx @biomejs/biome check --write .
+
+# Run the full test suite (pytest + Vitest) — the local CI gate.
+[group: "quality"]
+test:
+    uv run pytest -v
+    bun run test
+
+# Vitest with the coverage thresholds from vitest.config.js, as CI runs it.
+[group: "quality"]
+coverage:
+    bun run test:coverage
+
+# Unused exports / dependencies.
+[group: "quality"]
+knip:
+    bun run knip
+
+# Typecheck + build + lint + test + knip — the full local CI gate.
+[group: "quality"]
+check: typecheck build lint test knip
+
+##########
 # Corpus
 ##########
 
@@ -81,3 +119,8 @@ corpus-check host=env("COMFY_SSH_HOST", "popos.intra.lakuz.com") comfy_root=env(
 screenshots: build
     docker build -f screenshots/Dockerfile -t comfyui-sampler-info-screenshots .
     docker run --rm -v "$(pwd)/docs:/out" comfyui-sampler-info-screenshots
+
+# Remove caches, installed packages and coverage output (web/dist is committed and stays).
+[group: "build"]
+clean:
+    rm -rf node_modules coverage .pytest_cache .ruff_cache .venv

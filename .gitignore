@@ -11,7 +11,9 @@ coverage/
 
 
 # Editor
-.vscode/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
 .idea/
 *.swp
 *.swo
@@ -31,3 +33,9 @@ tmp/
 
 # Blueprint work-orders (task-specific, may contain sensitive details)
 docs/blueprint/work-orders/
+
+# Claude Code runtime state (managed by /configure:gitignore)
+.claude/worktrees/
+/worktrees/
+.claude/scheduled_tasks.lock
+.claude/settings.local.json
