@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.31](https://github.com/laurigates/comfyui-sampler-info/compare/comfyui-sampler-info-v0.1.30...comfyui-sampler-info-v0.1.31) (2026-12-24)
+
+
+### Miscellaneous
+
+* **deps:** update all non-major dependencies ([#112](https://github.com/laurigates/comfyui-sampler-info/issues/112)) ([7cb4a29](https://github.com/laurigates/comfyui-sampler-info/commit/7cb4a2972a8cb0bb7573e9e05c15658aa0995449))
+
 ## [0.1.30](https://github.com/laurigates/comfyui-sampler-info/compare/comfyui-sampler-info-v0.1.29...comfyui-sampler-info-v0.1.30) (2026-12-23)
 
 
