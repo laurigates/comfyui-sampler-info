@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.1.30](https://github.com/laurigates/comfyui-sampler-info/compare/comfyui-sampler-info-v0.1.29...comfyui-sampler-info-v0.1.30) (2026-12-23)
+
+
+### Documentation
+
+* **blueprint:** sync tracker paths and manifest with the code ([#137](https://github.com/laurigates/comfyui-sampler-info/issues/137)) ([afcc39f](https://github.com/laurigates/comfyui-sampler-info/commit/afcc39f15ec5f56f869559a84ed620f1c57f9744))
+
+
+### Miscellaneous
+
+* **deps:** update dependency filelock to v4.3.0 [security] ([#135](https://github.com/laurigates/comfyui-sampler-info/issues/135)) ([ae5e7e0](https://github.com/laurigates/comfyui-sampler-info/commit/ae5e7e01129f8ec85e9052336041bc6447c612e9))
+
 ## [0.1.29](https://github.com/laurigates/comfyui-sampler-info/compare/comfyui-sampler-info-v0.1.28...comfyui-sampler-info-v0.1.29) (2026-12-18)
 
 
