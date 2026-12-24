@@ -25,7 +25,7 @@ builds rebuild in ~30s when only the capture script or workflow change.
 | Component | Pin | Notes |
 |---|---|---|
 | ComfyUI | `COMFYUI_REF=v0.22.0` (Dockerfile `ARG`) | The frontend bundle that ships with this release is the one being screenshotted. Bumping changes font rendering and is a deliberate act. |
-| Playwright | `playwright@1.49.1` (`package.json`) | Playwright bundles a specific Chromium revision; pinning the package pins the browser. |
+| Playwright | `playwright` in `package.json` | Playwright bundles a specific Chromium revision; pinning the package pins the browser. |
 | Chromium flags | `--font-render-hinting=none` | Removes a common source of cross-host rendering drift. |
 | Viewport | `1280x800` @ `deviceScaleFactor: 2` | Fixed in `capture.mjs`. |
 
