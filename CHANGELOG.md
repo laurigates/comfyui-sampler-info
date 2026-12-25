@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.32](https://github.com/laurigates/comfyui-sampler-info/compare/comfyui-sampler-info-v0.1.31...comfyui-sampler-info-v0.1.32) (2026-12-25)
+
+
+### Bug Fixes
+
+* **deps:** update dependency playwright to v1.66.0 ([#136](https://github.com/laurigates/comfyui-sampler-info/issues/136)) ([b8a1da0](https://github.com/laurigates/comfyui-sampler-info/commit/b8a1da040918f53f8a816a43ff14a4c527438336))
+
 ## [0.1.31](https://github.com/laurigates/comfyui-sampler-info/compare/comfyui-sampler-info-v0.1.30...comfyui-sampler-info-v0.1.31) (2026-12-24)
 
 
