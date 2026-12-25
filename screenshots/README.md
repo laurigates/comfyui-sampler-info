@@ -121,7 +121,7 @@ issue, not the screenshot script.
 
 | Path | Purpose |
 |---|---|
-| `Dockerfile` | Multi-stage build: ComfyUI + CPU torch → + Node 22 + Playwright + Chromium |
+| `Dockerfile` | Multi-stage build: ComfyUI + CPU torch → + Node + Playwright + Chromium |
 | `entrypoint.sh` | Launches ComfyUI, waits for `/system_stats`, runs `capture.mjs` |
 | `capture.mjs` | Playwright driver (single-file ESM) — loads workflow, clicks widget, screenshots picker + tooltip |
 | `workflow.json` | Single-`KSampler`-node workflow at a fixed position |

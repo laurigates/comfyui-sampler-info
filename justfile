@@ -63,13 +63,13 @@ lint:
 format:
     uv run ruff format .
     uv run ruff check --fix .
-    bunx @biomejs/biome check --write .
+    bunx --no-install biome check --write .
 
 # Run the full test suite (pytest + Vitest) — the local CI gate.
 [group: "quality"]
 test:
     uv run pytest -v
-    bun run test
+    bun run test:coverage
 
 # Vitest with the coverage thresholds from vitest.config.js, as CI runs it.
 [group: "quality"]
