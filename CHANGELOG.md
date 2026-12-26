@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.33](https://github.com/laurigates/comfyui-sampler-info/compare/comfyui-sampler-info-v0.1.32...comfyui-sampler-info-v0.1.33) (2026-12-26)
+
+
+### Miscellaneous
+
+* adopt the shared tooling standard ([#143](https://github.com/laurigates/comfyui-sampler-info/issues/143)) ([5d74c8a](https://github.com/laurigates/comfyui-sampler-info/commit/5d74c8aa9fee0bd498cdcb33a95914bbf0d19964))
+
 ## [0.1.32](https://github.com/laurigates/comfyui-sampler-info/compare/comfyui-sampler-info-v0.1.31...comfyui-sampler-info-v0.1.32) (2026-12-25)
 
 
