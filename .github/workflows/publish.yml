@@ -14,17 +14,14 @@ jobs:
     steps:
       - name: Check out code
         uses: actions/checkout@v6
-
       - name: Set up Bun
         uses: oven-sh/setup-bun@v2
         with:
           bun-version-file: .bun-version
-
       - name: Install dependencies and build frontend
         run: |
           bun install --frozen-lockfile
           bun run build
-
       - name: Compute registry changelog from release notes
         # `comfy node publish` now sends the per-version changelog natively via
         # the COMFY_NODE_CHANGELOG env var (Comfy-Org/comfy-cli#467, released in
@@ -88,13 +85,15 @@ jobs:
             echo "::warning::registry changelog empty after transform; Updates left empty"
           fi
       - name: Publish Custom Node
+        # Pinned to the main SHA that supports `skip_checkout`. web/dist is now
+        # tracked (committed), so a checkout would restore it — but the `@v1` and
+        # tagged releases run an unconditional actions/checkout that would discard
+        # the freshly built workspace and ship whatever bundle is committed.
+        # skip_checkout reuses the just-built web/dist directly.
         uses: Comfy-Org/publish-node-action@d2366e7abb6ab16f3bb03e3520ae25c8cf749bc9 # main: skip_checkout support
         with:
-          # Personal access token issued at https://registry.comfy.org/
-          # Stored as a repo secret named REGISTRY_ACCESS_TOKEN.
+          # PAT issued at https://registry.comfy.org/, stored as the
+          # REGISTRY_ACCESS_TOKEN repo secret.
           personal_access_token: ${{ secrets.REGISTRY_ACCESS_TOKEN }}
-          # Skip the action's internal checkout, which would reset web/dist to
-          # the committed tree and discard the build above. Still required even
-          # though web/dist is git-tracked: the build must be the one made from
-          # this commit's src/, not whatever was committed. Needs the pinned main ref.
+          # Reuse the workspace the prior step already built (see pin comment).
           skip_checkout: 'true'
