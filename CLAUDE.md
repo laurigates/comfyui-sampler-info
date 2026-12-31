@@ -57,7 +57,7 @@ Two additive enhancements on combo widgets named `sampler_name` /
 | `tsconfig.json` | TypeScript config — strict, `tsc --noEmit` type gate. |
 | `knip.json` | Dead-code / unused-dependency check config. |
 | `pyproject.toml` | Comfy Registry metadata. `PublisherId` + `[tool.comfy] includes`. |
-| `.github/workflows/publish.yml` | Builds the frontend, then auto-publishes on `pyproject.toml` version bump. |
+| `.github/workflows/publish.yml` | Builds the frontend, then publishes when a GitHub release is published. |
 | `.github/workflows/ci.yml` | CI: lint, format, typecheck+build, test, and security checks on push/PR. |
 | `renovate.json` | Renovate config — automated dependency update PRs. |
 | `.github/workflows/renovate.yml` | Renovate runner workflow. |
