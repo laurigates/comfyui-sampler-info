@@ -9,10 +9,16 @@ on:
 permissions:
   contents: read
 
+# A new push to a pull request cancels its older run; runs on main always finish.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
 jobs:
   lint-python:
     name: Lint & format (Python)
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-slim
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v6
 
@@ -30,7 +36,8 @@ jobs:
 
   lint-js:
     name: Lint & format (JavaScript)
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-slim
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v6
 
@@ -44,6 +51,7 @@ jobs:
   typecheck-build:
     name: Typecheck & build (TypeScript)
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v6
 
@@ -75,6 +83,7 @@ jobs:
   test:
     name: Tests (Python)
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v6
 
@@ -90,6 +99,7 @@ jobs:
   test-js:
     name: Tests (JavaScript)
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v6
 
@@ -106,7 +116,8 @@ jobs:
 
   security:
     name: Security scanning
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-slim
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v6
         with:
