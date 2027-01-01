@@ -57,7 +57,7 @@ Two additive enhancements on combo widgets named `sampler_name` /
 | `tsconfig.json` | TypeScript config — strict, `tsc --noEmit` type gate. |
 | `knip.json` | Dead-code / unused-dependency check config. |
 | `pyproject.toml` | Comfy Registry metadata. `PublisherId` + `[tool.comfy] includes`. |
-| `.github/workflows/publish.yml` | Builds the frontend, then auto-publishes on `pyproject.toml` version bump. |
+| `.github/workflows/publish.yml` | Builds the frontend, then publishes when a GitHub release is published. |
 | `.github/workflows/ci.yml` | CI: lint, format, typecheck+build, test, and security checks on push/PR. |
 | `renovate.json` | Renovate config — automated dependency update PRs. |
 | `.github/workflows/renovate.yml` | Renovate runner workflow. |
@@ -67,7 +67,7 @@ Two additive enhancements on combo widgets named `sampler_name` /
 | `vitest.config.js` | Vitest configuration (Node env, `tests/js/**/*.test.js`; imports `src/index.ts`). |
 | `tests/` | pytest test suite: Python stub + JSON corpus validation. |
 | `tests/js/` | Vitest test suite for the pure functions in `src/index.ts` (ADR-0009). |
-| `RELEASE-CHECKLIST.md` | Manual publish steps (one-time + per-release). |
+| `RELEASE-CHECKLIST.md` | One-time and per-release publish steps. |
 
 ## Hard rules
 
@@ -281,10 +281,11 @@ Keyboard: <kbd>↑</kbd> <kbd>↓</kbd> <kbd>PgUp</kbd> <kbd>PgDn</kbd>
 
 See `RELEASE-CHECKLIST.md` for the full playbook. High level:
 
-- Semver in `pyproject.toml` — patch for corpus updates, minor for
-  picker features, major for breaking schema changes.
-- Push to `main` with a version bump in `pyproject.toml` →
-  `Comfy-Org/publish-node-action` auto-publishes to Comfy Registry.
+- release-please sets the version from the commit types: `fix` for corpus
+  updates, `feat` for picker features, `!` for breaking schema changes.
+  Don't edit `version` or `CHANGELOG.md` by hand.
+- Merging the release-please PR publishes the GitHub release, which
+  triggers `publish.yml` → Comfy Registry.
 - Branch-protection conventions: stage/commit on feature branches,
   open PRs. (The initial commit landed on `feature/initial-scaffold`
   for this reason; renamed to `main` only at first push.)
