@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.34](https://github.com/laurigates/comfyui-sampler-info/compare/comfyui-sampler-info-v0.1.33...comfyui-sampler-info-v0.1.34) (2027-01-02)
+
+
+### Miscellaneous
+
+* **deps:** pin dependencies ([#107](https://github.com/laurigates/comfyui-sampler-info/issues/107)) ([af780ec](https://github.com/laurigates/comfyui-sampler-info/commit/af780eca5f0c68369729cb49cd668a318696e09c))
+
 ## [0.1.33](https://github.com/laurigates/comfyui-sampler-info/compare/comfyui-sampler-info-v0.1.32...comfyui-sampler-info-v0.1.33) (2026-12-26)
 
 
